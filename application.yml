@@ -10,4 +10,4 @@ spring:
         format-sql: true
     hibernate:
       ddl-auto: update
-# https://github.com/BhavikJaviya24/ConfigProp.git
+
